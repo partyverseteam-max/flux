@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:ignore="HardcodedText">
+
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_flux_home"
+        android:title="Home" />
+
+    <item
+        android:id="@+id/nav_explore"
+        android:icon="@drawable/ic_flux_explore"
+        android:title="Explore" />
+
+    <item
+        android:id="@+id/nav_subscriptions"
+        android:icon="@drawable/ic_subscriptions"
+        android:title="@string/tab_subscriptions" />
+
+    <item
+        android:id="@+id/nav_library"
+        android:icon="@drawable/ic_bookmark"
+        android:title="Library" />
+
+    <item
+        android:id="@+id/nav_settings"
+        android:icon="@drawable/ic_settings"
+        android:title="@string/settings" />
+
+</menu>
