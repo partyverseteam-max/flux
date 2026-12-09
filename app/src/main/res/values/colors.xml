@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Flux Design System Tokens -->
+    <color name="flux_background">#080A12</color>
+    <color name="flux_surface">#171A27</color>
+    <color name="flux_surface_elevated">#22273B</color>
+    <color name="flux_purple">#9270FF</color>
+    <color name="flux_cyan">#27C9C1</color>
+    <color name="flux_text_primary">#F4F5FA</color>
+    <color name="flux_text_secondary">#AAB3C5</color>
+
+    <color name="contrastColor">@color/black</color>
+    <color name="defaultIconTint">@color/black</color>
+
+    <color name="ic_launcher_background">#080A12</color>
+
+    <color name="placeholder_background">#171A27</color>
+    <color name="placeholder_foreground">#22273B</color>
+
+    <!-- Light Theme -->
+    <color name="light_background_color">#EEEEEE</color>
+    <color name="light_dialog_background_color">#EEEEEE</color>
+    <color name="light_settings_accent_color">#9270FF</color>
+    <color name="light_separator_color">#32000000</color>
+    <color name="light_ripple_color">#48868686</color>
+    <color name="light_selected_color">#2a868686</color>
+    <color name="light_contrast_background_color">#1fa6a6a6</color>
+    <color name="light_shadow_start_color">#5a000000</color>
+    <color name="light_license_background_color">#ffffff</color>
+    <color name="light_license_text_color">#212121</color>
+    <color name="light_card_item_background_color">#F8F8F8</color>
+    <color name="light_card_item_contrast_color">#E9E9E9</color>
+    <color name="light_border_color">#33000000</color>
+
+    <!-- Dark Theme (Flux AMOLED) -->
+    <color name="dark_background_color">#080A12</color>
+    <color name="dark_dialog_background_color">#171A27</color>
+    <color name="dark_settings_accent_color">#9270FF</color>
+    <color name="dark_separator_color">#1AF4F5FA</color>
+    <color name="dark_ripple_color">#339270FF</color>
+    <color name="dark_selected_color">#2E9270FF</color>
+    <color name="dark_contrast_background_color">#1E2235</color>
+    <color name="dark_shadow_start_color">#99080A12</color>
+    <color name="dark_license_background_color">#171A27</color>
+    <color name="dark_license_text_color">#F4F5FA</color>
+    <color name="dark_queue_background_color">#E6080A12</color>
+    <color name="dark_card_item_background_color">#171A27</color>
+    <color name="dark_card_item_contrast_color">#22273B</color>
+    <color name="dark_border_color">#26F4F5FA</color>
+
+    <!-- Black Theme (Flux Pure AMOLED) -->
+    <color name="black_background_color">#080A12</color>
+    <color name="black_settings_accent_color">@color/dark_settings_accent_color</color>
+    <color name="black_separator_color">#1AF4F5FA</color>
+    <color name="black_contrast_background_color">#1E2235</color>
+    <color name="black_card_item_background_color">#171A27</color>
+    <color name="black_card_item_contrast_color">#22273B</color>
+    <color name="black_border_color">#26F4F5FA</color>
+
+    <!-- Miscellaneous -->
+    <color name="queue_background_color">@color/dark_queue_background_color</color>
+    <color name="drawer_header_font_color">#F4F5FA</color>
+    <color name="duration_background_color">#CC080A12</color>
+    <color name="live_duration_background_color">#c8E53935</color>
+    <color name="playlist_stream_count_background_color">#E6080A12</color>
+    <color name="duration_text_color">#F4F5FA</color>
+    <color name="video_overlay_color">#80080A12</color>
+
+    <color name="subscribe_text_color">#F4F5FA</color>
+    <color name="subscribed_background_color">#22273B</color>
+    <color name="subscribed_text_color">#AAB3C5</color>
+
+    <color name="transparent_background_color">#00000000</color>
+    <color name="selected_background_color">#4D9270FF</color>
+
+    <!-- GigaGet theme -->
+    <color name="bluegray">#22273B</color>
+
+    <!-- GigaGet download Theme colors -->
+    <color name="audio_left_to_load_color">#3327C9C1</color>
+    <color name="audio_already_load_color">#27C9C1</color>
+    <color name="video_left_to_load_color">#339270FF</color>
+    <color name="video_already_load_color">#9270FF</color>
+    <color name="subtitle_left_to_load_color">#33AAB3C5</color>
+    <color name="subtitle_already_load_color">#AAB3C5</color>
+
+    <!-- GigaGet Component colors -->
+    <color name="white">#F4F5FA</color>
+    <color name="white_secondary">#AAB3C5</color>
+
+    <color name="gray">#616161</color>
+
+    <color name="black">#080A12</color>
+
+</resources>
